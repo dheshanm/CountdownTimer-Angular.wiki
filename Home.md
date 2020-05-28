@@ -24,7 +24,7 @@ If you know your Event is Awesome, you can enable the Featured Countdown option 
 ### 3. Sharable URL for Events / Activites
 All Events created on this application will be generated along with a Sharable URL, which will show a countdown to that Event. This link can be used to drive more viewers to that page and can be used to promote the event in social media or be included along with an invite etc. to help participants and others track that Event.
 
-### 4. Hidable Events / Activities
+### 4. Hideable Events / Activities
 Hosting a super-secret part and don't want every other visitor of the application to know about your Event? Just Hide the Event. That will prevent the Event from being indexed in the public 'Top Countdowns', while still leaving you with an URL to share only with your intended participants.
 
  
